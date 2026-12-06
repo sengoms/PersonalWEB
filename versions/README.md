@@ -16,4 +16,4 @@ Archived snapshots of `index.html`, kept so each positioning pass can be compare
 | `v9-green-editorial-final.html` | 5 Dec 2026 | Last state of the green editorial design (v8 plus later edits), archived before the rebuild. |
 | `v10-executive-brief.html` | 5 Dec 2026 | Full rebuild for an executive and search-firm reader. Answer-first hero ("I take clinical AI from pilot to production"), background strip and five-figure stat band, numbered strengths with visible stacks, selected work rewritten as problem / what I did / what it delivers, the physician-question flow as an HTML stepper with sources collapsed, Lead / Translate / Decide above the C-suite table, experience with the functional title first. New identity: navy and teal on warm white, Newsreader, IBM Plex Sans and Mono. Person JSON-LD and Open Graph tags added. |
 
-Each version is also a git tag (`v0` to `v10`) on the commit where it was the live `index.html`.
+Each version is also a git tag (`v0` to `v8`; v9 and v10 not yet tagged) on the commit where it was the live `index.html`.
